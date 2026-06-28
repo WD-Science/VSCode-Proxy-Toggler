@@ -1,0 +1,39 @@
+{
+  "name": "proxy-toggler",
+  "displayName": "Proxy Toggler",
+  "description": "Включение и выключение прокси одной кнопкой",
+  "version": "1.0.2",
+  "publisher": "localdev",
+  "engines": {
+    "vscode": "^1.80.0",
+    "node": ">=24.11.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "scripts": {
+    "package": "npx @vscode/vsce package"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "proxy-toggler.toggle",
+        "title": "Toggle Proxy"
+      }
+    ],
+    "configuration": {
+      "title": "Proxy Toggler",
+      "properties": {
+        "proxyToggler.savedProxy": {
+          "type": "string",
+          "default": "http://example.com",
+          "description": "Адрес вашего прокси-сервера, который будет вставляться обратно."
+        }
+      }
+    }
+  }
+}
