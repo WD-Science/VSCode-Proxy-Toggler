@@ -18,7 +18,7 @@ Toggle VS Code proxy settings with a single click.
 ## Installation
 
 ```bash
-git clone https://github.com/your-username/vscode-proxy-toggler.git
+git clone https://github.com/WD-Science/VSCode-Proxy-Toggler.git
 cd vscode-proxy-toggler
 npm run package
 ```

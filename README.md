@@ -18,7 +18,7 @@
 ## Установка
 
 ```bash
-git clone https://github.com/ваш-username/vscode-proxy-toggler.git
+git clone https://github.com/WD-Science/VSCode-Proxy-Toggler.git
 cd vscode-proxy-toggler
 npm run package
 ```
