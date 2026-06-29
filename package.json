@@ -1,6 +1,6 @@
 {
-  "name": "proxy-toggler",
-  "displayName": "Proxy Toggler",
+  "name": "vscode-proxy-toggler",
+  "displayName": "VSCode Proxy Toggler",
   "description": "Включение и выключение прокси одной кнопкой",
   "version": "1.0.2",
   "publisher": "localdev",
